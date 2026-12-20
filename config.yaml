@@ -38,11 +38,11 @@ params:
       journal: 'Journal of magnetic resonance imaging : JMRI'
       link: https://doi.org/10.1002/jmri.70440
     2:
-      title: Rapid online deep artifact suppression for real-time spiral bSSFP CMR
-        with blipped-CAIPI simultaneous multi-slice imaging at 1.5 T.
+      title: 'Atlas for Health-learning from the nation''s health on the eve of the
+        COVID-19 pandemic in England: the nation as a cohort study.'
       year: 2026
-      journal: Magnetic resonance imaging
-      link: https://doi.org/10.1016/j.mri.2026.110751
+      journal: Lancet (London, England)
+      link: https://doi.org/10.1016/S0140-6736(26)01478-9
     3:
       title: 'Native T1 for Diagnosis and Risk Prediction in Amyloid Transthyretin
         Cardiomyopathy: An Observational Study on 1,675 Subjects.'
@@ -50,30 +50,29 @@ params:
       journal: JACC. Cardiovascular imaging
       link: https://doi.org/10.1016/j.jcmg.2026.07.026
     4:
+      title: Rapid online deep artifact suppression for real-time spiral bSSFP CMR
+        with blipped-CAIPI simultaneous multi-slice imaging at 1.5 T.
+      year: 2026
+      journal: Magnetic resonance imaging
+      link: https://doi.org/10.1016/j.mri.2026.110751
+    5:
       title: Training Deep Learning Based Dynamic MR Image Reconstruction Using Synthetic
         Fractals.
       year: 2026
       journal: Magnetic resonance in medicine
       link: https://doi.org/10.1002/mrm.70521
-    5:
-      title: Cardiovascular magnetic resonance for the diagnosis and monitoring of
-        Takayasu arteritis in children.
-      year: 2026
-      journal: 'Journal of cardiovascular magnetic resonance : official journal of
-        the Society for Cardiovascular Magnetic Resonance'
-      link: https://doi.org/10.1016/j.jocmr.2026.102854
     6:
-      title: Cardiopulmonary Exercise Testing vs 6-Minute Walk Test in Transthyretin
-        Amyloid Cardiomyopathy.
-      year: 2026
-      journal: JACC. CardioOncology
-      link: https://doi.org/10.1016/j.jaccao.2026.09.009
-    7:
       title: Validation of a Novel, Low-Cost, Portable MRI-Compatible Exercise Device
         in Healthy Volunteers and Patients With Pulmonary Hypertension.
       year: 2026
       journal: NMR in biomedicine
       link: https://doi.org/10.1002/nbm.70412
+    7:
+      title: Cardiopulmonary Exercise Testing vs 6-Minute Walk Test in Transthyretin
+        Amyloid Cardiomyopathy.
+      year: 2026
+      journal: JACC. CardioOncology
+      link: https://doi.org/10.1016/j.jaccao.2026.09.009
     8:
       title: 'The Fontan Circulation: When Net Flow Is Not the Whole Story.'
       year: 2026
